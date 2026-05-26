@@ -13,8 +13,7 @@ shop/
 │   ├── assets/
 │   │   ├── images/
 │   │   └── styles/
-│   │       ├── base.css
-│   │       └── primevue-theme.css       # Optional overrides
+│   │       └── base.css
 │   │
 │   ├── core/                            # Technical infrastructure (same idea as ERP)
 │   │   ├── http/
@@ -22,6 +21,8 @@ shop/
 │   │   │   └── apiEndpoints.ts          # Central endpoint dictionary for the shop
 │   │   ├── query/
 │   │   │   └── queryClient.ts           # Vue Query client configuration
+│   │   ├── theme/
+│   │   │   └── preset.ts                # primevue theme configuration
 │   │   └── error/
 │   │       └── errorHandler.ts
 │   │
@@ -68,7 +69,7 @@ shop/
 │   │   └── utils/                       # formatCurrency, parseDate, etc.
 │   │
 │   ├── layouts/                         # Page wrappers
-│   │   ├── StoreLayout.vue              # Header (logo, search, mini-cart) + footer + <router-view>
+│   │   ├── DefaultLayout.vue            # Header (logo, search, mini-cart) + footer + <router-view>
 │   │   └── AuthLayout.vue               # Centered layout for login/registration
 │   │
 │   ├── stores/                          # Global Pinia stores (cross-cutting only)
